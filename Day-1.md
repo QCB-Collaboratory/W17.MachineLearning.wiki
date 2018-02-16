@@ -1,18 +1,20 @@
-# Introduction, Python review and Jupyter notebooks
+### Introduction, Python review and Jupyter notebooks
 
 The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0).
 
-<a href="https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0"><img src="./materials/day_1/day1_thumbnailr.png" width=300px /></a>
+<a href="https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0"><img src="../../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
 
-### Class materials
+## Class materials
 
-* [In-class practice](./materials/day_1/DecisionTreePractice.pdf) for Decision Trees and Random Forests.
-* [Click here](https://github.com/QCB-Collaboratory/W17.MachineLearning/raw/master/materials/day_1/Data_Practice_DecisionTrees.dat.zip) to download the data used in the Decision Tree practice.
+* [In-class practice](../../blob/master/materials/day_1/DecisionTreePractice.pdf) for Decision Trees and Random Forests.
+* [Click here](../../raw/master/materials/day_1/Data_Practice_DecisionTrees.dat.zip) to download the data used in the Decision Tree practice.
 * [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/My%20First%20Notebook.ipynb) of the first day.
 * You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
 
 
-### Great examples of Jupyter Notebooks
+<br />
+
+## Great examples of Jupyter Notebooks
 
 You will find below a list of great examples of notebooks to use as inspiration for your own work. Because all of these notebooks are publicly available, you can download them and open locally to examine them. If you want even more notebooks, check out this [gallery of notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#signal-and-sound-processing) provided by the Jupyter project.
 
@@ -55,7 +57,7 @@ Generic data analysis and introductory notebooks
 * [Example of Machine Learning](http://nbviewer.jupyter.org/github/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) with the Iris dataset.
 
 
-### More about object orientation
+## More about object orientation
 
 If you want to learn more about object orientation in Python, you can find below some resources to help you getting started.
 
