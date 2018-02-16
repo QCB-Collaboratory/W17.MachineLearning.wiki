@@ -59,6 +59,8 @@ Generic data analysis and introductory notebooks
 * [Example of Machine Learning](http://nbviewer.jupyter.org/github/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) with the Iris dataset.
 
 
+<br />
+
 ## More about object orientation
 
 If you want to learn more about object orientation in Python, you can find below some resources to help you getting started.
