@@ -4,6 +4,8 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 
 <a href="https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
 
+<br />
+
 ## Class materials
 
 * [In-class practice](../blob/master/materials/day_1/DecisionTreePractice.pdf) for Decision Trees and Random Forests.
