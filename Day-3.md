@@ -1,4 +1,4 @@
-# Regression and clustering
+### Regression and clustering
 
 The slides from Day 3 are available [here](https://www.dropbox.com/s/szmxeqclhgcjwq5/MachineLearning_Python_Collaboratory_day3.pdf?dl=0).
 
