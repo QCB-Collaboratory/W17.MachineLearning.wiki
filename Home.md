@@ -36,6 +36,10 @@ In this workshop, we explore applications of Machine Learning to analyze biologi
 
 Students are encouraged to attend to the Advanced Python and Modern Statistics workshops, although no advanced knowledge will be assumed.
 
+<p align="center">
+<img src="../raw/master/materials/MLpipeline.png" width=500px" />
+</p>
+
 <br />
 
 ## Technical requirements
