@@ -20,6 +20,8 @@ The following figure is from Mangul's paper:
 
 <br />
 
+<br />
+
 ## Journal articles about Machine Learning in Biology
 
 * [Machine Learning and Its Applications to Biology](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030116), by Tarca et al (Plos Comp Biol)
