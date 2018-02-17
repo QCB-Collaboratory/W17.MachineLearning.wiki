@@ -25,6 +25,8 @@ Are you a biology major (or a B.A. in a field not related to computer science) a
 * [Machine learning applications in cancer prognosis and prediction](http://www.sciencedirect.com/science/article/pii/S2001037014000464), by K. Kourou et al (Comp Struct Biotech J)
 
 
+<br /> 
+
 ## Nature Biotech's primers
 
 * [What's a support vector machine?](https://www.nature.com/articles/nbt1206-1565), by W. Noble
