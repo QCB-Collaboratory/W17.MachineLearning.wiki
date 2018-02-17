@@ -14,6 +14,10 @@ Article published on Forbes, [What Is The Future Of Machine Learning In Biology?
 
 Are you a biology major (or a B.A. in a field not related to computer science) and are you struggling with learning more advanced topics related to data analysis and statistics? You are not alone. In [Addressing the digital divide in contemporary biology: Lessons from teaching UNIX](http://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7), by Mangul et al., this issue is discussed and a methodology to teach command-line tools is proposed based on the authors' experience. 
 
+The following figure is from Mangul's paper:
+
+<img src="https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/figures/figure.png" width="400" />
+
 <br />
 
 ## Journal articles about Machine Learning in Biology
