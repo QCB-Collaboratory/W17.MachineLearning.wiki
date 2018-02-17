@@ -1,5 +1,5 @@
 # Machine Learning Workshop
-<img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
+<img src="../raw/master/materials/GoalFigure.png" width="100"/>
 
 <br />
 
