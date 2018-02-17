@@ -1,7 +1,7 @@
 Here are some resources to keep you advancing your studies and find everything you need to apply Machine Learning by yourself in your research. If you find anything interesting and would like to add to the list below, [please leave us a message](./README.md#contact)!
 
 
-### General readings
+## General readings
 
 Article published on Forbes, [What Is The Future Of Machine Learning In Biology?](https://www.forbes.com/sites/quora/2016/03/28/what-is-the-future-of-machine-learning-in-biology/#6f906cde37bb), by Isabelle Guyon. Here's an interesting quote:
 
@@ -24,7 +24,7 @@ Are you a biology major (or a B.A. in a field not related to computer science) a
 * [Machine learning applications in cancer prognosis and prediction](http://www.sciencedirect.com/science/article/pii/S2001037014000464), by K. Kourou et al (Comp Struct Biotech J)
 
 
-### Nature Biotech's primers
+## Nature Biotech's primers
 
 * [What's a support vector machine?](https://www.nature.com/articles/nbt1206-1565), by W. Noble
 
