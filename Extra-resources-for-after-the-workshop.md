@@ -7,6 +7,9 @@ Here are some resources to keep you advancing your studies and find everything y
 
 > Current practice in biology and medicine, based on statistical testing loosely (or not at all) taking into account the problem of multiple testing, lead to many false discoveries, as notes by Professor Ioannidis. Dealing with big data requires new tools and a deep understanding of modern statistics, as taught by Vapnik, Hastie, Tibshirani, and others. Once properly understood by biologist and doctors, ML will considerably accelerate research in these areas.
 
+
+## Journal articles about Machine Learning in Biology
+
 * [Machine Learning and Its Applications to Biology](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030116), by Tarca et al (Plos Comp Biol)
 
 * [Machine learning in bioinformatics](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics), by Larranaga et at (Briefings in Bioinformatics)
@@ -19,6 +22,9 @@ Here are some resources to keep you advancing your studies and find everything y
 ### Nature Biotech's primers
 
 * [What's a support vector machine?](https://www.nature.com/articles/nbt1206-1565), by W. Noble
+
 * [What are decision trees?](https://www.nature.com/articles/nbt0908-1011), by C. Kingsford and S. Salzberg
+
 * [What are artificial neural networks?](https://www.nature.com/articles/nbt1386), by A. Krogh
+
 * [How does gene expression clustering work?](https://www.nature.com/articles/nbt1205-1499), by P. D'haeseleer
