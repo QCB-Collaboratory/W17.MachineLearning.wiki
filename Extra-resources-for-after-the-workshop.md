@@ -3,10 +3,15 @@ Here are some resources to keep you advancing your studies and find everything y
 
 ### General readings
 
-* Article published on Forbes, [What Is The Future Of Machine Learning In Biology?](https://www.forbes.com/sites/quora/2016/03/28/what-is-the-future-of-machine-learning-in-biology/#6f906cde37bb). Here's an interesting quote:
+Article published on Forbes, [What Is The Future Of Machine Learning In Biology?](https://www.forbes.com/sites/quora/2016/03/28/what-is-the-future-of-machine-learning-in-biology/#6f906cde37bb), by Isabelle Guyon. Here's an interesting quote:
 
 > Current practice in biology and medicine, based on statistical testing loosely (or not at all) taking into account the problem of multiple testing, lead to many false discoveries, as notes by Professor Ioannidis. Dealing with big data requires new tools and a deep understanding of modern statistics, as taught by Vapnik, Hastie, Tibshirani, and others. Once properly understood by biologist and doctors, ML will considerably accelerate research in these areas.
 
+<br />
+
+Are you a biology major (or a B.A. in a field not related to computer science) and are you struggling with learning more advanced topics related to data analysis and statistics? You are not alone. In [Addressing the digital divide in contemporary biology: Lessons from teaching UNIX](http://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7), by Mangul et al., this issue is discussed and a methodology to teach command-line tools is proposed based on the authors' experience. 
+
+<br />
 
 ## Journal articles about Machine Learning in Biology
 
