@@ -2,7 +2,7 @@
 
 The slides from Day 3 are available [here](https://www.dropbox.com/s/szmxeqclhgcjwq5/MachineLearning_Python_Collaboratory_day3.pdf?dl=0).
 
-<a href="https://www.dropbox.com/s/szmxeqclhgcjwq5/MachineLearning_Python_Collaboratory_day3.pdf?dl=0"><img src="../blob/master/materials/day_3/day3_thumbnail.png" width=300px /></a>
+<a href="https://www.dropbox.com/s/szmxeqclhgcjwq5/MachineLearning_Python_Collaboratory_day3.pdf?dl=0"><img src="../raw/master/materials/day_3/day3_thumbnail.png" width=300px /></a>
 
 ## Class materials
 
