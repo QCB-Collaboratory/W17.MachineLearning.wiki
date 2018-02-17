@@ -15,11 +15,11 @@ This is the homepage for the Collaboratory Workshop, Machine Learning with Pytho
 
 * [Extra resources for after the workshop](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki/Extra-resources-for-after-the-workshop)
 
-* [Technical requirements](./README.md#technical-requirements)
+* [Technical requirements](#technical-requirements)
 
-* [Contact](./README.md#contact)
+* [Contact](#contact)
 
-* [Material's license](./README.md#materials-license)
+* [Material's license](#materials-license)
 
 
 <br />
@@ -60,7 +60,7 @@ There are several ways you can contact us:
 
 ## Material's license
 
-This material is shared under the [GNU General Public License v3.0](https://github.com/QCB-Collaboratory/W17.MachineLearning/blob/master/LICENSE), please take a moment to read it. Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights.
+This material is shared under the [GNU General Public License v3.0](../blob/master/LICENSE), please take a moment to read it. Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights.
 
 ```
 Workshop - Machine Learning with Python
