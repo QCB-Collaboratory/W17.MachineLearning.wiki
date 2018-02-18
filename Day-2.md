@@ -19,8 +19,40 @@ Slides from this class are available [here](https://www.dropbox.com/s/4q1pk2c4xm
 
 <br />
 
-## Jupyter with other languages
+## Non-technical reading about overfitting in biology
+
+Overfitting is a classical problem in the Machine Learning literature, but is often overlooked in applications. Here are a few papers that discuss overfitting and its impact on quantitative biology and medicine. These are, of course, just a few examples - if you know of any other interesting resource, [please let us know](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki#contact).
+
+[What You See May Not Be What You Get: A Brief, Nontechnical Introduction to Overfitting in Regression-Type Models](https://journals.lww.com/psychosomaticmedicine/Abstract/2004/05000/What_You_See_May_Not_Be_What_You_Get__A_Brief,.21.aspx), by Dr. Babyak, published in Psychosomatic Medicine
+
+> Statistical models, such as linear or logistic regression or survival analysis, are frequently used as a means to answer scientific questions in psychosomatic research. Many who use these techniques, however, apparently fail to appreciate fully the problem of overfitting, ie, capitalizing on the idiosyncrasies of the sample at hand. Overfitted models will fail to replicate in future samples, thus creating considerable uncertainty about the scientific merit of the finding.
+
+[Prevention of overfitting in cryo-EM structure determination](https://www.nature.com/articles/nmeth.2115), by Dr. Scheres, published in Nature Methods
+
+>
+
+[Applications of machine learning in animal behaviour studies](https://www.sciencedirect.com/science/article/pii/S0003347216303360), by Dr. Valleta et al., published in Animal Behaviour.
+
+> ML algorithms can deal with nonlinearities and interactions among variables because the models are flexible enough to fit the data (as opposed to rigid linear regression models, for example). However, this flexibility needs to be constrained to avoid fitting noise (overfitting). Hyperparameters, specific to the ML algorithm, are tuned by cross-validation to strike a balance between underfitting and overfitting, known as the bias–variance trade-off (see Fig. 2a).
+
+[The problem of overfitting](https://pubs.acs.org/doi/abs/10.1021/ci0342472), by Dr. Hawkins, published in Journal of Chemical Information and Modeling.
+
+<br />
+
+Below a few applications that apply methods to avoid overfitting in biological and medical applications.
+
+* [Structural biology: Proteins in dynamic equilibrium](https://www.nature.com/articles/4681046a), published in Nature.
+
+* [Model-based analysis of multishell diffusion MR data for tractography: How to get over fitting problems](http://onlinelibrary.wiley.com/doi/10.1002/mrm.24204/full), published in Magnetic Resonance in Medicine (2012).
+
+* [Parameter estimation in systems biology models using spline approximation](https://bmcsystbiol.biomedcentral.com/articles/10.1186/1752-0509-5-14), published in BCM Systems Biology.
+
+<br />
+
+## Resources to use Jupyter Notebooks with other languages
 
 * [Julia language](https://github.com/JuliaLang/IJulia.jl) for jupyter
+
 * [R language](http://blog.revolutionanalytics.com/2015/09/using-r-with-jupyter-notebooks.html) for jupyter
+
 * Kernel connecting [Matlab with jupyter](https://github.com/calysto/matlab_kernel)
