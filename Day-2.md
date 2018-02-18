@@ -9,9 +9,12 @@ Slides from this class are available [here](https://www.dropbox.com/s/4q1pk2c4xm
 
 ## Class materials
 
+* Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_2/Practice_Day_2.ipynb) with the code from day 2
+
+
 * [Click here](../raw/master/materials/day_2/Day2_testdataset.zip) for the dataset explored on Day 1.
+
 * [Click here](../blob/master/materials/day_2/banana_dataset.csv) for the banana dataset.
-* [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_2/Practice_Day_2.ipynb) with the code from day 2
 
 
 <br />
