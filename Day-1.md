@@ -8,7 +8,7 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 
 ## Class materials
 
-* [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/My%20First%20Notebook.ipynb) of the first day.
+* Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/My%20First%20Notebook.ipynb) with all commands from the first day.
 
 * You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
 
