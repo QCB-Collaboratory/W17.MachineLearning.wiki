@@ -21,10 +21,11 @@ Slides from this class are available [here](https://www.dropbox.com/s/4q1pk2c4xm
 
 ## Non-technical reading about overfitting in biology
 
-[John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) on overfitting:
+Overfitting is a classical problem in the Machine Learning literature, but is often overlooked in applications. Here's a famous quote from [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann):
+
 > With four parameters I can fit an elephant and with five I can make him wiggle his trunk.
 
-Overfitting is a classical problem in the Machine Learning literature, but is often overlooked in applications. Here are a few papers that discuss overfitting and its impact on quantitative biology and medicine. These are, of course, just a few examples - if you know of any other interesting resource, [please let us know](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki#contact).
+We provide below a list of papers that discuss overfitting and its impact on quantitative biology and medicine. These are, of course, just a few examples - if you know of any other interesting resource, [please let us know](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki#contact).
 
 [What You See May Not Be What You Get: A Brief, Nontechnical Introduction to Overfitting in Regression-Type Models](https://journals.lww.com/psychosomaticmedicine/Abstract/2004/05000/What_You_See_May_Not_Be_What_You_Get__A_Brief,.21.aspx), by Dr. Babyak, published in Psychosomatic Medicine
 
@@ -38,11 +39,9 @@ Overfitting is a classical problem in the Machine Learning literature, but is of
 
 > ML algorithms can deal with nonlinearities and interactions among variables because the models are flexible enough to fit the data (as opposed to rigid linear regression models, for example). However, this flexibility needs to be constrained to avoid fitting noise (overfitting). Hyperparameters, specific to the ML algorithm, are tuned by cross-validation to strike a balance between underfitting and overfitting, known as the bias–variance trade-off (see Fig. 2a).
 
-[The problem of overfitting](https://pubs.acs.org/doi/abs/10.1021/ci0342472), by Dr. Hawkins, published in Journal of Chemical Information and Modeling.
-
 <br />
 
-Below a few applications that apply methods to avoid overfitting in biological and medical applications.
+Finally, we also selected a list of papers that apply specific methods to avoid overfitting in biological and medical applications.
 
 * [Controlling the Overfitting of Heritability in Genomic Selection through Cross Validation](https://www.nature.com/articles/s41598-017-14070-z), published in Scientific Reports.
 * [Structural biology: Proteins in dynamic equilibrium](https://www.nature.com/articles/4681046a), published in Nature.
