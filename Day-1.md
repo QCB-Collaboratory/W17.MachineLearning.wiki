@@ -10,7 +10,7 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 
 ## Class materials
 
-* Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/Day-1_notebook.ipynb) with all commands from the first day.
+* Here is a (static) [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/Day-1_notebook.ipynb) with all commands from the first day.
 
 * For a _**LIVE and editable**_ version of Jupyter Notebook: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/QCB-Collaboratory/W17.MachineLearning/master?filepath=materials%2Fday_1%2FDay-1_notebook.ipynb)
 
