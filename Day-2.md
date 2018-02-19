@@ -1,3 +1,7 @@
+<img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
+
+<br />
+
 ### Classification, performance and cross-validation
 
 Slides from this class are available [here](https://www.dropbox.com/s/4q1pk2c4xmgd257/MachineLearning_Python_Collaboratory_day2.pdf?dl=0).
