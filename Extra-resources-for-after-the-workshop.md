@@ -1,5 +1,8 @@
 <img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
 
+<br />
+<br />
+
 Here are some resources to keep you advancing your studies and find everything you need to apply Machine Learning by yourself in your research. 
 
 If you find anything interesting and would like to add to the list below, [please leave us a message](./README.md#contact)!
