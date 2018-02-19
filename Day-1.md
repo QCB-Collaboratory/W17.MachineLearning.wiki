@@ -1,3 +1,7 @@
+<img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
+
+<br />
+
 ### Introduction, Python review and Jupyter notebooks
 
 The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0).
