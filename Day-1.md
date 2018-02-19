@@ -13,12 +13,17 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 * You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
 
 
+<br />
+
 #### Exercise with Random Trees
 
 * [In-class practice](../blob/master/materials/day_1/DecisionTreePractice.pdf) for Decision Trees and Random Forests.
-
 * [Click here](../raw/master/materials/day_1/Data_Practice_DecisionTrees.dat.zip) to download the data used in the Decision Tree practice.
 
+#### Breast cancer dataset
+
+* [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) available on UCI Machine Learning Database.
+* [Original paper](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/1905/0000/Nuclear-feature-extraction-for-breast-tumor-diagnosis/10.1117/12.148698.full?SSO=1) that published this dataset.
 
 <br />
 
