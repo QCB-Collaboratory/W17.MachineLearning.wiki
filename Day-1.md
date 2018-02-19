@@ -29,7 +29,7 @@ The live version above does not require accounts or virtually anything installed
 
 ### Extra comments
 
-* You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
+* You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82, published by [Mack et al. in Nature Communications](https://www.nature.com/articles/s41467-017-01741-8).
 
 
 <br />
