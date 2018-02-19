@@ -1,3 +1,5 @@
+<img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
+
 Here are some resources to keep you advancing your studies and find everything you need to apply Machine Learning by yourself in your research. 
 
 If you find anything interesting and would like to add to the list below, [please leave us a message](./README.md#contact)!
@@ -31,6 +33,8 @@ The following figure is from Mangul's paper:
 * [Machine learning in cell biology – teaching computers to recognize phenotypes](http://jcs.biologists.org/content/126/24/5529), by Sommer & Gerlich (J Cell Science)
 
 * [Machine learning applications in cancer prognosis and prediction](http://www.sciencedirect.com/science/article/pii/S2001037014000464), by K. Kourou et al (Comp Struct Biotech J)
+
+* [Support Vector Machines and Kernels for Computational Biology](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000173), by Ben-Hur (Plos Comp Biol.)
 
 
 <br /> 
