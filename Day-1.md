@@ -14,7 +14,7 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 
 Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/Day-1_notebook.ipynb) with all commands from the first day.
 
-**LIVE** and editable version of Jupyter Notebook: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/QCB-Collaboratory/W17.MachineLearning/master?filepath=materials%2Fday_1%2FDay-1_notebook.ipynb)
+For a _**LIVE and editable**_ version of Jupyter Notebook: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/QCB-Collaboratory/W17.MachineLearning/master?filepath=materials%2Fday_1%2FDay-1_notebook.ipynb)
 
 The live version above does not require accounts or virtually anything installed on your own computer. However, because it is a public service, you may experience lags.
 
