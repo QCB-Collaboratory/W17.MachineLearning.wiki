@@ -45,10 +45,10 @@ Students are encouraged to attend to the Advanced Python and Modern Statistics w
 ## Technical requirements
 
 Attendees should have a working copy of Python 2 or 3 with the following packages:
-* Numpy
-* Matplotlib
-* Scikit-Learn
-* Jupyter Notebooks
+* [Numpy](http://www.numpy.org/)
+* [Matplotlib](http://matplotlib.org/)
+* [Scikit-Learn](http://scikit-learn.org/)
+* [Jupyter Notebooks](https://jupyter.org)
 
 **ProTip:** regardless of your operating system, you can install [Continuum Analytics's Anaconda](https://www.anaconda.com/download) and all of the above requirements will be met. The installation process usually takes a few minutes. This is **highly recommended** if you are not an experienced user.
 
