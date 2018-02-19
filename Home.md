@@ -14,19 +14,12 @@ This is the homepage for the Collaboratory Workshop, Machine Learning with Pytho
 ### Table of contents
 
 * [Workshop description](./#workshop-description)
-
 * [Day 1](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki/Day-1) - Jupyter and Machine Learning
-
 * [Day 2](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki/Day-2) - Classification and performance
-
 * [Day 3](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki/Day-3) - Cross-validation and regression
-
 * [Extra resources for after the workshop](https://github.com/QCB-Collaboratory/W17.MachineLearning/wiki/Extra-resources-for-after-the-workshop)
-
 * [Technical requirements](#technical-requirements)
-
 * [Contact](#contact)
-
 * [Material's license](#materials-license)
 
 
