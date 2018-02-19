@@ -12,11 +12,13 @@ The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2
 
 ## Class materials
 
-* Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/Day-1_notebook.ipynb) with all commands from the first day.
+Here is a [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_1/Day-1_notebook.ipynb) with all commands from the first day.
 
-* For a **LIVE** Jupyter Notebook with all commands that you can edit without anything installed, launch [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/QCB-Collaboratory/W17.MachineLearning/master?filepath=https%3A%2F%2Fgithub.com%2FQCB-Collaboratory%2FW17.MachineLearning%2Fblob%2Fmaster%2Fmaterials%2Fday_1%2FDay-1_notebook.ipynb). This is a trial service, so users may experience lags and delays.
+**LIVE** and editable version of Jupyter Notebook: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/QCB-Collaboratory/W17.MachineLearning/master?filepath=https%3A%2F%2Fgithub.com%2FQCB-Collaboratory%2FW17.MachineLearning%2Fblob%2Fmaster%2Fmaterials%2Fday_1%2FDay-1_notebook.ipynb)
 
-* You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
+The live version above does not require accounts or virtually anything installed on your own computer. However, because it is a public service, you may experience lags.
+
+You can find [here](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-017-01741-8/MediaObjects/41467_2017_1741_MOESM4_ESM.mp4) the video from slide 82.
 
 #### Exercise with Random Trees
 
