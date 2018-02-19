@@ -1,6 +1,8 @@
 # Machine Learning Workshop
+
 <img src="../raw/master/materials/qcbCollaboratory_logo.png" width="100"/>
 
+<br />
 <br />
 
 This is the homepage for the Collaboratory Workshop, Machine Learning with Python (February 2018). I will be updating this website after the workshop is finished to fix any problems we may have found in the slides, and post the videos of each the three days. This workshop is offered by the [QCBio Collaboratory](https://qcb.ucla.edu/collaboratory/workshops/machinelearning/) (UCLA).
