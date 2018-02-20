@@ -4,9 +4,9 @@
 
 ### Introduction, Python review and Jupyter notebooks
 
-The slides from Day 1 are available [here](https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0).
+The slides from Day 1 are available [here](https://www.dropbox.com/s/onsdknmsuvwcn2k/MachineLearning_Python_Collaboratory_day1.pdf?dl=0).
 
-<a href="https://www.dropbox.com/s/o8jiciq3ps2nh47/MachineLearning_Python_Collaboratory_day1.pdf?dl=0"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
+<a href="https://www.dropbox.com/s/onsdknmsuvwcn2k/MachineLearning_Python_Collaboratory_day1.pdf?dl=0"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
 
 ## Class materials
 
