@@ -25,6 +25,11 @@ The live version above does not require accounts or virtually anything installed
 
 * [Click here](../raw/master/materials/day_2/Day2_testdataset.zip) to download the dataset used with Decision Trees.
 
+Because this dataset presents a very simple and obvious pattern, it is a great way to practice the construction of classifiers. Here is a plot of how this dataset looks like:
+
+<img src="../raw/master/materials/day_2/syntheticDataset.png" width=300px /></a>
+
+
 
 ### After-the-class practice
 
