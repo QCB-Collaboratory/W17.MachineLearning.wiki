@@ -21,7 +21,7 @@ The live version above does not require accounts or virtually anything installed
 
 
 
-### Synthetic datasets to practice classification
+### Synthetic dataset to practice classification
 
 * [Click here](../raw/master/materials/day_2/Day2_testdataset.zip) to download the dataset used with Decision Trees.
 
