@@ -4,9 +4,9 @@
 
 ### Classification, performance and cross-validation
 
-Slides from this class are available [here](https://www.dropbox.com/s/4q1pk2c4xmgd257/MachineLearning_Python_Collaboratory_day2.pdf?dl=0).
+Slides from this class are available [here](https://www.dropbox.com/s/ll6wq9h9ic41vvu/MachineLearning_Python_Collaboratory_day2.pdf?dl=0).
 
-<a href="https://www.dropbox.com/s/4q1pk2c4xmgd257/MachineLearning_Python_Collaboratory_day2.pdf?dl=0"><img src="../raw/master/materials/day_2/day2_thumbnail.png" width=300px /></a>
+<a href="https://www.dropbox.com/s/ll6wq9h9ic41vvu/MachineLearning_Python_Collaboratory_day2.pdf?dl=0"><img src="../raw/master/materials/day_2/day2_thumbnail.png" width=300px /></a>
 
 
 <br />
