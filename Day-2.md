@@ -29,11 +29,18 @@ Because this dataset presents a very simple and obvious pattern, it is a great w
 
 <img src="../raw/master/materials/day_2/syntheticDataset.png" width=300px /></a>
 
-
-
 ### After-the-class practice
 
 * [Click here](../blob/master/materials/day_2/banana_dataset.csv) for the Banana Dataset.
+
+
+<br />
+
+## Resources to use Jupyter Notebooks with other languages
+
+* [Julia language](https://github.com/JuliaLang/IJulia.jl) for jupyter
+* [R language](http://blog.revolutionanalytics.com/2015/09/using-r-with-jupyter-notebooks.html) for jupyter
+* Kernel connecting [Matlab with jupyter](https://github.com/calysto/matlab_kernel)
 
 
 <br />
@@ -87,14 +94,3 @@ One common approach to using precision and recall is the construction of [ROC cu
 
 * [Evaluating the added predictive ability of a new marker: From area under the ROC curve to reclassification and beyond](http://onlinelibrary.wiley.com/doi/10.1002/sim.2929/full), by﻿ Michael Pencina et al. in Statistics in Medicine
 * [Receiver-operating characteristic (ROC) plots: a fundamental evaluation tool in clinical medicine.](http://clinchem.aaccjnls.org/content/39/4/561.short), by M H Zweig and G Campbell in Clinical Chemistry.
-
-
-<br />
-
-## Resources to use Jupyter Notebooks with other languages
-
-* [Julia language](https://github.com/JuliaLang/IJulia.jl) for jupyter
-
-* [R language](http://blog.revolutionanalytics.com/2015/09/using-r-with-jupyter-notebooks.html) for jupyter
-
-* Kernel connecting [Matlab with jupyter](https://github.com/calysto/matlab_kernel)
