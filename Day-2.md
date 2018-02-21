@@ -83,7 +83,7 @@ Below you will find a list of recent publications that go beyond accuracy, explo
 * [The genomic landscape of Neanderthal ancestry in present-day humans](https://www.nature.com/articles/nature12961), by Sriram Sankararaman et al. in Nature.
 * [MetaMass, a tool for meta-analysis of subcellular proteomics data](https://www.nature.com/articles/nmeth.3967), by Fridtjof Lund-Johansen et al. in Nature Methods.
 
-One common approach to using precision and recall is the construction of ROC curves. Here are a few review papers that discuss how this is employed in bio-medical applications.
+One common approach to using precision and recall is the construction of [ROC curves](https://en.wikipedia.org/wiki/Receiver_operating_characteristic). Here are a few review papers that discuss how this is employed in bio-medical applications.
 
 * [Evaluating the added predictive ability of a new marker: From area under the ROC curve to reclassification and beyond](http://onlinelibrary.wiley.com/doi/10.1002/sim.2929/full), by﻿ Michael Pencina et al. in Statistics in Medicine
 * [Receiver-operating characteristic (ROC) plots: a fundamental evaluation tool in clinical medicine.](http://clinchem.aaccjnls.org/content/39/4/561.short), by M H Zweig and G Campbell in Clinical Chemistry.
