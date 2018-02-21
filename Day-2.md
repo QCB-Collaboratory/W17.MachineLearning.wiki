@@ -13,7 +13,7 @@ Slides from this class are available [here](https://www.dropbox.com/s/ll6wq9h9ic
 
 ## Class materials
 
-Here is a (static) [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_2/Practice_Day_2.ipynb) with the code from day 2
+Here is a (static) [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_2/Day-2_notebook.ipynb) with the code from day 2
 
 
 ### Synthetic datasets to practice classification
