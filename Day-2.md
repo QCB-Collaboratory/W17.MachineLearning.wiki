@@ -20,7 +20,10 @@ Here is a (static) [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Col
 
 * [Click here](../raw/master/materials/day_2/Day2_testdataset.zip) to download the dataset used with Decision Trees.
 
-* [Click here](../blob/master/materials/day_2/banana_dataset.csv) for the banana dataset.
+
+### After-the-class practice
+
+* [Click here](../blob/master/materials/day_2/banana_dataset.csv) for the Banana Dataset.
 
 
 <br />
