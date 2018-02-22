@@ -12,3 +12,7 @@ The slides from Day 3 are available [here](https://www.dropbox.com/s/szmxeqclhgc
 
 * [Click here](https://github.com/QCB-Collaboratory/W17.MachineLearning/raw/master/materials/day_2/Day2_testdataset.zip) for the dataset used with regression.
 * [Jupyter Notebook](http://nbviewer.jupyter.org/github/QCB-Collaboratory/W17.MachineLearning/blob/master/materials/day_3/Pratice_Day_3.ipynb) with the code from day 3
+
+### Synthetic dataset used for polynomial regression
+
+* [Click here](https://raw.githubusercontent.com/QCB-Collaboratory/W17.MachineLearning/master/materials/day_3/Regression_Exercise_dataset.dat) to download the dataset used in the regression examples.
