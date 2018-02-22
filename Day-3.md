@@ -2,7 +2,7 @@
 
 <br />
 
-### Regression and clustering
+### Regression and unsupervised learning
 
 The slides from Day 3 are available [here](https://www.dropbox.com/s/cqta7tnflz4d62i/MachineLearning_Python_Collaboratory_day3.pdf?dl=0).
 
