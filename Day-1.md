@@ -4,9 +4,9 @@
 
 ### Introduction, Python review and Jupyter notebooks
 
-The slides from Day 1 are available [here](https://drive.google.com/open?id=12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ).
+The slides from Day 1 are available [here](https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing).
 
-<a href="https://drive.google.com/open?id=12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
+<a href="https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>
 
 ## Class materials
 
