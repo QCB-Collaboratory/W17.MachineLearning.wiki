@@ -12,9 +12,6 @@
 <a href="https://www.youtube.com/watch?v=6bxlABMc-10"><img src="
 https://img.youtube.com/vi/6bxlABMc-10/2.jpg" width=300px /></a>  
 
-Slides from this class are available 
-
-
 
 <br />
 
