@@ -3,12 +3,14 @@
 <br />
 
 ### Introduction, Python review and Jupyter notebooks
-The slides and video from Day 1 are available below
+The slides and video from Day 1 are available below:
 
-| **Slides** | **Video** |
-|:----------:|:-----:|
-|     <a href="https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>     |  <a href="https://www.youtube.com/watch?v=7Iy1BylhlSE"><img src="
-https://img.youtube.com/vi/7Iy1BylhlSE/2.jpg /></a>    |
+- Slides are available[here](https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing)
+<a href="https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing"><img src="../raw/master/materials/day_1/day1_thumbnailr.png" width=300px /></a>  
+
+- The video is available [here](https://www.youtube.com/watch?v=7Iy1BylhlSE)
+<a href="https://www.youtube.com/watch?v=7Iy1BylhlSE"><img src="
+https://img.youtube.com/vi/7Iy1BylhlSE/2.jpg" width=300px /></a>  
 
 
 
