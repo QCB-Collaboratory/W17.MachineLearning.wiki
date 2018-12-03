@@ -7,10 +7,12 @@
 
 
 - Slides are available  [here](https://drive.google.com/file/d/1o3_pmaoWtyQE_cxZ-qj4hmRfmGTovNZA/view?usp=sharing).
+
 <a href="https://drive.google.com/file/d/1o3_pmaoWtyQE_cxZ-qj4hmRfmGTovNZA/view?usp=sharing"><img src="../raw/master/materials/day_3/day3_thumbnail.png" width=150px /></a>
 
 
 - The video is available [here](https://www.youtube.com/watch?v=7Iy1BylhlSE)
+
 <a href="https://www.youtube.com/watch?v=NSXwh5BFIls"><img src="
 https://img.youtube.com/vi/NSXwh5BFIls/1.jpg" width=150px /></a>  
 
