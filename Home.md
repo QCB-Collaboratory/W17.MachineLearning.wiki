@@ -43,13 +43,14 @@ Students are encouraged to attend to the Advanced Python and Modern Statistics w
 
 ## Technical requirements
 
-Attendees should have a working copy of Python 2 or 3 with the following packages:
+Attendees should have a working copy of Python 3 with the following packages:
 * [Numpy](http://www.numpy.org/)
 * [Matplotlib](http://matplotlib.org/)
 * [Scikit-Learn](http://scikit-learn.org/)
 * [Jupyter Notebooks](https://jupyter.org)
 
-**ProTip:** regardless of your operating system, you can install [Continuum Analytics's Anaconda](https://www.anaconda.com/download) and all of the above requirements will be met. The installation process usually takes a few minutes. This is **highly recommended** if you are not an experienced user.
+All these libraries are directly available using the [distribution Anaconda](https://www.anaconda.com/download). We **highly recommend** users to install prior the begging of the course this distribution by reviewing these [instructions](https://drive.google.com/open?id=1b8Tevu5R5cm2qobXwy1kcH73Kzt7MhMm).
+
 
 
 <br />
@@ -60,7 +61,7 @@ There are several ways you can contact us:
 
 * You can use the [Issues Page](https://github.com/QCB-Collaboratory/W17.MachineLearning/issues) of this repository to post questions, comments and suggestions. These will be visible to everyone.
 
-* You can [contact me, Thiago, directly](http://thmosqueiro.vandroiy.com/contact).
+* You can [contact me, Renaud, directly](https://dessalles.github.io/#Contact).
 
 * Also, check out [the QCBio Collaboratory](https://qcb.ucla.edu/collaboratory/) for more information and other workshops available to the UCLA community.
 
