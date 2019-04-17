@@ -29,3 +29,6 @@ The live version above does not require accounts or virtually anything installed
 ### Synthetic dataset used for polynomial regression
 
 * [Click here](https://raw.githubusercontent.com/QCB-Collaboratory/W17.MachineLearning/master/materials/day_3/Regression_Exercise_dataset.dat) to download the dataset used in the regression examples.
+
+## About Deep neural network
+* great videos about 1blue3brown will give you a good first insight: https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
